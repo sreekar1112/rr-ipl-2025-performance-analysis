@@ -1,7 +1,7 @@
 # rr-ipl-2025-performance-analysis
 # 📊 Rajasthan Royals IPL 2025 — Performance Analysis
+ Data-driven sports analytics project focused on performance insights and decision-making
 
---> Data-driven sports analytics project focused on performance insights and decision-making
 
 ---
 
